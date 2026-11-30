@@ -2817,6 +2817,41 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: "Updated Dex to v2.46.0"
+        - kind: changed
+          description: "Use Chainguard-compatible arguments and manage ServiceAccount imagePullSecrets"
+      artifacthub.io/images: |
+        - name: dex
+          image: ghcr.io/dexidp/dex:v2.46.0
+    apiVersion: v2
+    appVersion: 2.46.0
+    created: "2026-11-30T18:17:17.282887517Z"
+    description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
+      connectors.
+    digest: 1da25879323434c8cf53d455ad85da3920a5b3ba6edb488b5c4ffb024ab76461
+    home: https://dexidp.io/
+    icon: https://dexidp.io/favicons/favicon.svg
+    keywords:
+    - oidc
+    - oauth
+    - identity-provider
+    - saml
+    kubeVersion: '>=1.20.0-0'
+    maintainers:
+    - email: mark.sagikazar@gmail.com
+      name: sagikazarmark
+      url: https://sagikazarmark.com
+    name: dex
+    sources:
+    - https://github.com/dexidp/dex
+    - https://github.com/dexidp/helm-charts/tree/master/charts/dex
+    type: application
+    urls:
+    - https://github.com/Bluescape/helm/releases/download/dex-0.26.0-bs1/dex-0.26.0-bs1.tgz
+    version: 0.26.0-bs1
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: "Update Dex to 2.44.0"
       artifacthub.io/images: |
         - name: dex
@@ -5048,4 +5083,4 @@ entries:
     urls:
     - https://github.com/Bluescape/helm/releases/download/splunk-connect-for-kubernetes-1.5.4-alpha/splunk-connect-for-kubernetes-1.5.4-alpha.tgz
     version: 1.5.4-alpha
-generated: "2026-11-06T17:29:31.699690467Z"
+generated: "2026-11-30T18:17:17.283856204Z"
